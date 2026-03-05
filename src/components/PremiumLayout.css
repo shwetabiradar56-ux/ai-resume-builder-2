@@ -1,0 +1,46 @@
+.premium-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.layout-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.main-content-area {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.main-workspace {
+  flex: 7;
+  overflow-y: auto;
+  background: #0f172a;
+}
+
+.secondary-panel {
+  flex: 3;
+  border-left: 1px solid #334155;
+}
+
+@media (max-width: 1024px) {
+  .main-content-area {
+    flex-direction: column;
+  }
+
+  .main-workspace {
+    flex: none;
+    height: 60vh;
+  }
+
+  .secondary-panel {
+    flex: none;
+    height: 40vh;
+  }
+}

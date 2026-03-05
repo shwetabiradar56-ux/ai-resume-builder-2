@@ -1,0 +1,40 @@
+.context-header {
+  padding: 1.5rem 2rem;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+.context-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #94a3b8;
+  margin-bottom: 0.75rem;
+}
+
+.breadcrumb-project {
+  font-weight: 600;
+}
+
+.breadcrumb-separator {
+  color: #64748b;
+}
+
+.breadcrumb-step {
+  color: #667eea;
+  font-weight: 500;
+}
+
+.context-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 0.5rem;
+}
+
+.context-description {
+  font-size: 1rem;
+  color: #94a3b8;
+  line-height: 1.6;
+}

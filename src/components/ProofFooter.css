@@ -1,0 +1,90 @@
+.proof-footer {
+  background: #0f172a;
+  border-top: 1px solid #334155;
+  padding: 1.5rem 2rem;
+}
+
+.proof-header {
+  margin-bottom: 1.5rem;
+}
+
+.proof-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 0.5rem;
+}
+
+.proof-subtitle {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.steps-overview {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.step-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #1e293b;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  border: 1px solid #334155;
+}
+
+.step-status-badge.complete {
+  background: #064e3b;
+  border-color: #10b981;
+  color: #d1fae5;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: #334155;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.step-status-badge.complete .step-number {
+  background: #10b981;
+}
+
+.step-name {
+  font-weight: 500;
+}
+
+.submission-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.submission-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: #334155;
+  border-radius: 0.5rem;
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.submission-link:hover {
+  background: #475569;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,167 @@
+.resume-preview {
+  background: white;
+  min-height: 11in;
+  padding: 0.5in;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #1a202c;
+}
+
+.preview-content {
+  max-width: 8.5in;
+  margin: 0 auto;
+}
+
+.preview-header {
+  text-align: center;
+  border-bottom: 2px solid #2d3748;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.preview-name {
+  font-size: 24pt;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: 0.5px;
+}
+
+.preview-contact {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  font-size: 10pt;
+  color: #4a5568;
+}
+
+.preview-contact span {
+  display: flex;
+  align-items: center;
+}
+
+.preview-section {
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  font-size: 14pt;
+  font-weight: 600;
+  color: #2d3748;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.section-content {
+  color: #4a5568;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.preview-item {
+  margin-bottom: 1.25rem;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.25rem;
+}
+
+.item-position {
+  font-size: 12pt;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0;
+}
+
+.item-company {
+  font-size: 11pt;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+.item-dates {
+  font-size: 10pt;
+  color: #718096;
+  margin-bottom: 0.5rem;
+  font-style: italic;
+}
+
+.item-description {
+  color: #4a5568;
+  margin: 0.5rem 0 0 0;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.item-details {
+  font-size: 10pt;
+  color: #718096;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skill-tag {
+  background: #edf2f7;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 10pt;
+  color: #2d3748;
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.skill-level {
+  color: #718096;
+  font-size: 9pt;
+}
+
+/* Template Variations */
+.template-minimal .preview-header {
+  border-bottom: 2px solid #1a202c;
+}
+
+.template-minimal .section-title {
+  color: #1a202c;
+  border-bottom: 1px solid #cbd5e0;
+}
+
+@media print {
+  .resume-preview {
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  @page {
+    margin: 0.5in;
+  }
+}
+
+@media (max-width: 768px) {
+  .resume-preview {
+    padding: 1rem;
+  }
+  
+  .preview-contact {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .item-header {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
